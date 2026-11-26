@@ -17,10 +17,10 @@ from openmm.app import (
     StateDataReporter,
 )
 
-VARIANT = "wt"            # Change to "mut_A33A" for the mutant
-CHUNK_INDEX = 0         # Change to 1, 2, 3, ... for later chunks
-CHUNK_NS = 5.0          # 5 ns per chunk (~37 min at 195 ns/day)
-REPORT_INTERVAL = 5_000 # Save every 10 ps at 2 fs
+VARIANT = os.environ.get("TYC1_VARIANT", "wt")
+CHUNK_INDEX = int(os.environ.get("TYC1_CHUNK_INDEX", "0"))
+CHUNK_NS = 5.0
+REPORT_INTERVAL = 5_000
 
 INPUT_DIR = "/kaggle/input/datasets/milashb/tyc1-structures"
 OUT_DIR = "/kaggle/working"
