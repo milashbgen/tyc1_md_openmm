@@ -22,7 +22,7 @@ CHUNK_INDEX = 0         # Change to 1, 2, 3, ... for later chunks
 CHUNK_NS = 5.0          # 5 ns per chunk (~37 min at 195 ns/day)
 REPORT_INTERVAL = 5_000 # Save every 10 ps at 2 fs
 
-INPUT_DIR = "/kaggle/input/tyc1-structures"
+INPUT_DIR = "/kaggle/input/datasets/milashb/tyc1-structures"
 OUT_DIR = "/kaggle/working"
 os.makedirs(OUT_DIR, exist_ok=True)
 
